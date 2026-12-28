@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.service.focinkodi" name="FOC in Kodi" version="0.4.0" provider-name="Amethyst-Sysadmin">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0"/>
+	</requires>
+	<extension point="xbmc.service" library="service.py"/>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">FOC in Kodi</summary>
+		<description lang="en_GB">Synchronises haptics from Restim style funscript bundles with a FOC Stim device over the local network. All processing is handled within Kodi (no control apps needed).</description>
+		<platform>all</platform>
+		<license>MIT</license>
+		<assets>
+			<icon>resources/icon.png</icon>
+		</assets>
+	</extension>
+</addon>

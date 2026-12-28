@@ -1,0 +1,299 @@
+# Kodi Media Center language file
+# Addon Name: FOC in Kodi
+# Addon id: script.service.focinkodi
+# Addon Provider: Amethyst-Sysadmin
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Kodi Translation Team\n"
+"Language-Team: English (https://kodi.weblate.cloud/languages/en_gb/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# General category
+msgctxt "#32000"
+msgid "General"
+msgstr ""
+
+# Enabled toggle
+msgctxt "#32001"
+msgid "Enabled"
+msgstr ""
+
+# FOC Stim IP address
+msgctxt "#32002"
+msgid "FOC Stim IP address"
+msgstr ""
+
+# FOC Stim IP address (control heading)
+msgctxt "#32003"
+msgid "IP address of FOC Stim device"
+msgstr ""
+
+# Preset selector
+msgctxt "#32004"
+msgid "Preset"
+msgstr ""
+
+# Preset option: Default
+msgctxt "#32005"
+msgid "Default"
+msgstr ""
+
+# Preset option: Punchy
+msgctxt "#32006"
+msgid "Punchy"
+msgstr ""
+
+# Preset option: Spicy
+msgctxt "#32007"
+msgid "Spicy"
+msgstr ""
+
+# Preset option: Punchy + Spicy
+msgctxt "#32008"
+msgid "Punchy + Spicy"
+msgstr ""
+
+# Synchronisation category
+msgctxt "#32009"
+msgid "Synchronisation"
+msgstr ""
+
+# Sync offset
+msgctxt "#32010"
+msgid "Sync offset (ms)"
+msgstr ""
+
+# 3-phase calibration category
+msgctxt "#32011"
+msgid "Three-phase calibration"
+msgstr ""
+
+# 3-phase calibration electrode A
+msgctxt "#32012"
+msgid "Electrode A (dB)"
+msgstr ""
+
+# 3-phase calibration electrode B
+msgctxt "#32013"
+msgid "Electrode B (dB)"
+msgstr ""
+
+# 3-phase calibration electrode C
+msgctxt "#32014"
+msgid "Electrode C (dB)"
+msgstr ""
+
+# 3-phase centre reduction
+msgctxt "#32015"
+msgid "Centre reduction (%)"
+msgstr ""
+
+# 4-phase calibration category
+msgctxt "#32016"
+msgid "Four-phase calibration"
+msgstr ""
+
+# 4-phase calibration electrode A
+msgctxt "#32017"
+msgid "Electrode A (dB)"
+msgstr ""
+
+# 4-phase calibration electrode B
+msgctxt "#32018"
+msgid "Electrode B (dB)"
+msgstr ""
+
+# 4-phase calibration electrode C
+msgctxt "#32019"
+msgid "Electrode C (dB)"
+msgstr ""
+
+# 4-phase calibration electrode D
+msgctxt "#32020"
+msgid "Electrode D (dB)"
+msgstr ""
+
+# 4-phase centre reduction
+msgctxt "#32021"
+msgid "Centre reduction (%)"
+msgstr ""
+
+# Electrode layouts category
+msgctxt "#32022"
+msgid "Electrode layouts"
+msgstr ""
+
+# 3-phase electrode order setting
+msgctxt "#32023"
+msgid "Three-phase electrode order"
+msgstr ""
+
+# 4-phase electrode order setting
+msgctxt "#32024"
+msgid "Four-phase electrode order"
+msgstr ""
+
+# 3-phase layout options (lexicographic; order mirrors LAYOUTS_3PH in config.py)
+msgctxt "#32025"
+msgid "1, 2, 3"
+msgstr ""
+
+msgctxt "#32026"
+msgid "1, 3, 2"
+msgstr ""
+
+msgctxt "#32027"
+msgid "2, 1, 3"
+msgstr ""
+
+msgctxt "#32028"
+msgid "2, 3, 1"
+msgstr ""
+
+msgctxt "#32029"
+msgid "3, 1, 2"
+msgstr ""
+
+msgctxt "#32030"
+msgid "3, 2, 1"
+msgstr ""
+
+# 4-phase layout options (lexicographic; order mirrors LAYOUTS_4PH in config.py)
+msgctxt "#32031"
+msgid "1, 2, 3, 4"
+msgstr ""
+
+msgctxt "#32032"
+msgid "1, 2, 4, 3"
+msgstr ""
+
+msgctxt "#32033"
+msgid "1, 3, 2, 4"
+msgstr ""
+
+msgctxt "#32034"
+msgid "1, 3, 4, 2"
+msgstr ""
+
+msgctxt "#32035"
+msgid "1, 4, 2, 3"
+msgstr ""
+
+msgctxt "#32036"
+msgid "1, 4, 3, 2"
+msgstr ""
+
+msgctxt "#32037"
+msgid "2, 1, 3, 4"
+msgstr ""
+
+msgctxt "#32038"
+msgid "2, 1, 4, 3"
+msgstr ""
+
+msgctxt "#32039"
+msgid "2, 3, 1, 4"
+msgstr ""
+
+msgctxt "#32040"
+msgid "2, 3, 4, 1"
+msgstr ""
+
+msgctxt "#32041"
+msgid "2, 4, 1, 3"
+msgstr ""
+
+msgctxt "#32042"
+msgid "2, 4, 3, 1"
+msgstr ""
+
+msgctxt "#32043"
+msgid "3, 1, 2, 4"
+msgstr ""
+
+msgctxt "#32044"
+msgid "3, 1, 4, 2"
+msgstr ""
+
+msgctxt "#32045"
+msgid "3, 2, 1, 4"
+msgstr ""
+
+msgctxt "#32046"
+msgid "3, 2, 4, 1"
+msgstr ""
+
+msgctxt "#32047"
+msgid "3, 4, 1, 2"
+msgstr ""
+
+msgctxt "#32048"
+msgid "3, 4, 2, 1"
+msgstr ""
+
+msgctxt "#32049"
+msgid "4, 1, 2, 3"
+msgstr ""
+
+msgctxt "#32050"
+msgid "4, 1, 3, 2"
+msgstr ""
+
+msgctxt "#32051"
+msgid "4, 2, 1, 3"
+msgstr ""
+
+msgctxt "#32052"
+msgid "4, 2, 3, 1"
+msgstr ""
+
+msgctxt "#32053"
+msgid "4, 3, 1, 2"
+msgstr ""
+
+msgctxt "#32054"
+msgid "4, 3, 2, 1"
+msgstr ""
+
+# 3-phase electrode order help
+msgctxt "#32055"
+msgid "Which electrode order three-phase content is expecting (explained in the readme)."
+msgstr ""
+
+# 4-phase electrode order help
+msgctxt "#32056"
+msgid "Which electrode order four-phase content is expecting (explained in the readme)."
+msgstr ""
+
+# Preset option: RIP
+msgctxt "#32057"
+msgid "RIP"
+msgstr ""
+
+# Preferred mode setting
+msgctxt "#32058"
+msgid "Preferred mode"
+msgstr ""
+
+# Preferred mode option: Three-phase
+msgctxt "#32059"
+msgid "Three-phase"
+msgstr ""
+
+# Preferred mode option: Four-phase
+msgctxt "#32060"
+msgid "Four-phase"
+msgstr ""
+
+# Preferred mode help
+msgctxt "#32061"
+msgid "Determines which will play if a video provides both 3-phase (alpha/beta) and 4-phase (e1-e4) funscripts."
+msgstr ""
