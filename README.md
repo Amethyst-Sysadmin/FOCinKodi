@@ -10,6 +10,16 @@ A Kodi add-on that synchronises Restim style funscript bundles with a FOC Stim d
 * Supports both 3 and 4 phase configurations.
 * Very reliable and consistent sync (since the code is running within the video player itself).
 
+## Installation
+
+Download the .zip file for the latest build from the [releases page](https://github.com/Amethyst-Sysadmin/FOCinKodi/releases/).
+
+Use the "Install from zip file" option in Kodi (found under Settings/Add-ons) to install it.
+
+On Android and Android TV boxes, if Kodi cannot see the .zip file, you might need to grant the Kodi app permission to access all files (as it can only see media files by default).
+
+The add-on provides a settings page where it is necessary to configure the IP address of your FOC Stim device. Most users will also want to adjust other settings there later, such as electrode calibrations and sync offset.
+
 ## Files and naming
 
 The add-on looks for supported haptic files alongside the videos you're playing. They must have EXACTLY the same base filename as the video, and the extensions shown below.
