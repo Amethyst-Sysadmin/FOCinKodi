@@ -15,15 +15,15 @@ A Kodi add-on that synchronises Restim style funscript bundles with a FOC Stim d
 The add-on looks for supported haptic files alongside the videos you're playing. They must have EXACTLY the same base filename as the video, and the extensions shown below.
 
 Required files:
-- For 3-phase: `<video>.alpha.funscript` + `<video>.beta.funscript`
-- For 4-phase: `<videothe>.e1.funscript` + `<video>.e2.funscript` + `<video>.e3.funscript` + `<video>.e4.funscript`
+* For 3-phase: `<video>.alpha.funscript` + `<video>.beta.funscript`
+* For 4-phase: `<videothe>.e1.funscript` + `<video>.e2.funscript` + `<video>.e3.funscript` + `<video>.e4.funscript`
 
 The following optional files are also supported, and will control additional aspects of the output:
-- Volume: `<video>.volume.funscript`
-- Carrier frequency: `<video>.frequency.funscript`
-- Pulse frequency: `<video>.pulse_frequency.funscript`
-- Pulse width: `<video>.pulse_width.funscript`
-- Pulse rise time: `<video>.pulse_rise_time.funscript`
+* Volume: `<video>.volume.funscript`
+* Carrier frequency: `<video>.frequency.funscript`
+* Pulse frequency: `<video>.pulse_frequency.funscript`
+* Pulse width: `<video>.pulse_width.funscript`
+* Pulse rise time: `<video>.pulse_rise_time.funscript`
 
 You can also provide a `<video>.foc.ini` file alongside the video in order to specify the parameter ranges and the electrode layouts that should be used when playing it (explained further below).
 
@@ -107,9 +107,9 @@ The add-on logs various information to Kodi's main log file "kodi.log". See [thi
 
 This was a quick project I wanted for personal use, and later decided to release. AI was heavily used for the implementation, with an LLM writing 100% of the original code (everything that wasn't pinched from Restim).
 
-Specification and design: Human
-Implementation and code: AI
-This readme: Human
+* Specification and design: Human
+* Implementation and code: AI
+* This readme: Human
 
 ## Contribution policy
 
